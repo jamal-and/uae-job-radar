@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "enterprise": "2026-11-28T13:45:00.173Z",
+    "enterprise": "2026-11-28T21:26:31.283Z",
     "jsearch": "2026-11-28T13:45:00.173Z",
-    "workableSearch": "2026-11-28T13:45:00.173Z",
-    "getro": "2026-11-28T13:45:00.173Z"
+    "workableSearch": "2026-11-28T21:26:31.283Z",
+    "getro": "2026-11-28T21:26:31.283Z"
   },
   "sources": [
     "ashby:elevenlabs",
@@ -152,6 +152,7 @@
     "fp:ardent|geospatial analyst|uae": "2026-11-18T08:20:05.162Z",
     "fp:arkestro|senior it support engineer|uae": "2026-11-18T22:40:46.590Z",
     "fp:armorcode|customer success engineer cse sr cse|uae": "2026-11-20T10:12:23.015Z",
+    "fp:arootah|ai executive leadership coach|uae": "2026-11-28T21:26:31.283Z",
     "fp:arootah|fractional ai governance risk advisor|uae": "2026-11-28T13:45:00.173Z",
     "fp:arootah|fractional ai operating model advisor|uae": "2026-11-28T13:45:00.173Z",
     "fp:arootah|fractional ai training advisor|uae": "2026-11-28T13:45:00.173Z",
@@ -603,9 +604,11 @@
     "fp:fusemachines|senior analytics engineer|uae": "2026-11-18T08:20:05.162Z",
     "fp:gameplan tech|product engineer|uae": "2026-11-20T18:40:20.520Z",
     "fp:gamesim keywords studios|lead programmer freelance talent pool|uae": "2026-11-26T22:53:46.259Z",
+    "fp:gamesim keywords studios|senior a i programmer freelance talent pool|uae": "2026-11-28T21:26:31.283Z",
     "fp:gamesim keywords studios|senior boss designer freelance talent pool|uae": "2026-11-26T22:53:46.259Z",
     "fp:gamesim keywords studios|senior character artist freelance talent pool|uae": "2026-11-26T22:53:46.259Z",
     "fp:gamesim keywords studios|senior level designer freelance talent pool 2027 opportunities|uae": "2026-11-25T12:45:55.567Z",
+    "fp:gamesim keywords studios|senior systems designer freelance talent pool 2027 opportunities|uae": "2026-11-28T21:26:31.283Z",
     "fp:gamesim keywords studios|senior technical designer freelance talent pool|uae": "2026-11-26T22:53:46.259Z",
     "fp:gamurs group|junior editorial writer weekend focused|uae": "2026-11-21T15:37:49.542Z",
     "fp:garner health|director partnerships|uae": "2026-11-21T00:21:46.000Z",
@@ -696,6 +699,7 @@
     "fp:keenfinity|business development manager dubai levant iraq|uae": "2026-11-25T22:06:06.699Z",
     "fp:keep company|data lead|uae": "2026-11-26T04:08:23.796Z",
     "fp:kettle|senior product designer|uae": "2026-11-25T22:06:06.699Z",
+    "fp:keyfactor|channel account manager|uae": "2026-11-28T21:26:31.283Z",
     "fp:kimberly clark|director people strategy|uae": "2026-11-28T13:45:00.173Z",
     "fp:koala health|client acquisitions specialist inside sales|uae": "2026-11-25T03:02:03.342Z",
     "fp:koala health|lead generation specialist|uae": "2026-11-26T04:08:23.796Z",
@@ -2044,6 +2048,10 @@
     "remotedxb:3823099": "2026-11-28T13:45:00.173Z",
     "remotedxb:3823100": "2026-11-28T13:45:00.173Z",
     "remotedxb:3824543": "2026-11-28T13:45:00.173Z",
+    "remotedxb:3825596": "2026-11-28T21:26:31.283Z",
+    "remotedxb:3826280": "2026-11-28T21:26:31.283Z",
+    "remotedxb:3826281": "2026-11-28T21:26:31.283Z",
+    "remotedxb:3826289": "2026-11-28T21:26:31.283Z",
     "smartrecruiters:deliveryhero:744000100380245": "2026-11-18T06:06:49.024Z",
     "smartrecruiters:deliveryhero:744000104668570": "2026-11-18T06:06:49.024Z",
     "smartrecruiters:deliveryhero:744000104669132": "2026-11-18T06:06:49.024Z",
