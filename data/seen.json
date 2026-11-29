@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "enterprise": "2026-11-29T02:34:07.257Z",
+    "enterprise": "2026-11-29T10:58:24.809Z",
     "jsearch": "2026-11-29T02:34:07.257Z",
-    "workableSearch": "2026-11-29T02:34:07.257Z",
-    "getro": "2026-11-29T02:34:07.257Z"
+    "workableSearch": "2026-11-29T10:58:24.809Z",
+    "getro": "2026-11-29T10:58:24.809Z"
   },
   "sources": [
     "ashby:elevenlabs",
@@ -1020,6 +1020,7 @@
     "fp:third bridge|vp sales dxb|uae": "2026-11-25T22:06:06.699Z",
     "fp:thorne|regulatory business system analyst|uae": "2026-11-25T03:02:03.342Z",
     "fp:thorne|sales enablement support specialist|uae": "2026-11-24T19:06:04.389Z",
+    "fp:tire agent|accounting manager|uae": "2026-11-29T10:58:24.809Z",
     "fp:toast|product marketing manager fintech|uae": "2026-11-21T07:37:20.155Z",
     "fp:topicals|graphic designer brand experience|uae": "2026-11-21T00:21:46.000Z",
     "fp:topicals|senior digital designer|uae": "2026-11-21T00:21:46.000Z",
@@ -2054,6 +2055,7 @@
     "remotedxb:3826280": "2026-11-28T21:26:31.283Z",
     "remotedxb:3826281": "2026-11-28T21:26:31.283Z",
     "remotedxb:3826289": "2026-11-28T21:26:31.283Z",
+    "remotedxb:3827641": "2026-11-29T10:58:24.809Z",
     "smartrecruiters:deliveryhero:744000100380245": "2026-11-18T06:06:49.024Z",
     "smartrecruiters:deliveryhero:744000104668570": "2026-11-18T06:06:49.024Z",
     "smartrecruiters:deliveryhero:744000104669132": "2026-11-18T06:06:49.024Z",
