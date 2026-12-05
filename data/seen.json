@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "enterprise": "2026-12-05T16:33:28.628Z",
+    "enterprise": "2026-12-05T22:50:17.708Z",
     "jsearch": "2026-12-05T16:33:28.628Z",
-    "workableSearch": "2026-12-05T16:33:28.628Z",
-    "getro": "2026-12-05T16:33:28.628Z"
+    "workableSearch": "2026-12-05T22:50:17.708Z",
+    "getro": "2026-12-05T22:50:17.708Z"
   },
   "sources": [
     "ashby:elevenlabs",
@@ -157,6 +157,7 @@
     "fp:|icelandic apparel brand linguist clothing brand|uae": "2026-12-03T13:19:33.127Z",
     "fp:|inbound sales manager|uae": "2026-12-05T16:33:28.628Z",
     "fp:|information security analyst|uae": "2026-12-04T23:59:28.397Z",
+    "fp:|inside sale representative|uae": "2026-12-05T22:50:17.708Z",
     "fp:|insurance specialist|uae": "2026-12-05T16:33:28.628Z",
     "fp:|integration engineer|uae": "2026-12-04T08:20:19.384Z",
     "fp:|intern|uae": "2026-12-03T13:19:33.127Z",
@@ -289,6 +290,7 @@
     "fp:|ugc manager|uae": "2026-12-03T13:19:33.127Z",
     "fp:|ui ux designer|uae": "2026-12-03T13:19:33.127Z",
     "fp:|un women management specialist organizational performance and business intelligence ipsa 11 homebased|uae": "2026-12-03T13:19:33.127Z",
+    "fp:|vciso|uae": "2026-12-05T22:50:17.708Z",
     "fp:|vendor support specialist|uae": "2026-12-03T13:19:33.127Z",
     "fp:|vice president of practice operations|uae": "2026-12-04T17:18:58.033Z",
     "fp:|vice president product marketing|uae": "2026-12-04T17:18:58.033Z",
@@ -2878,6 +2880,8 @@
     "remotedxb:3984805": "2026-12-05T16:33:28.628Z",
     "remotedxb:3986680": "2026-12-05T16:33:28.628Z",
     "remotedxb:3989506": "2026-12-05T16:33:28.628Z",
+    "remotedxb:3991188": "2026-12-05T22:50:17.708Z",
+    "remotedxb:3991238": "2026-12-05T22:50:17.708Z",
     "smartrecruiters:deliveryhero:744000100380245": "2026-11-18T06:06:49.024Z",
     "smartrecruiters:deliveryhero:744000104668570": "2026-11-18T06:06:49.024Z",
     "smartrecruiters:deliveryhero:744000104669132": "2026-11-18T06:06:49.024Z",
