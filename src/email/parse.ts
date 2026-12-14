@@ -1,6 +1,7 @@
 // Turns a job-alert email into jobs. Each site sends its own layout, so instead of relying on it, the
 // parser looks for links to job pages (which every alert has), and reads the title, company, and
 // location from the text around each link.
+import { createHash } from 'node:crypto';
 import { parse, type HTMLElement } from 'node-html-parser';
 import type { Job, Site } from '../types.ts';
 
@@ -23,8 +24,17 @@ export const SITES: Record<Site, SiteRule> = {
   },
   indeed: {
     from: /(^|\.)(indeed\.com|indeedemail\.com)$/i,
-    jobId: (url) => (/indeed\.com$/i.test(url.hostname) ? (url.searchParams.get('jk') ?? url.searchParams.get('vjk')) : null),
-    canonical: (id) => `https://ae.indeed.com/viewjob?jk=${id}`,
+    // Sponsored jobs come as an ad click link with no job id; the ad code stands in for one, and the
+    // link itself is kept, since it is the only way to the job. The radar also matches jobs by
+    // company, title, and city, so the same job from another email isn't sent twice.
+    jobId: (url) => {
+      if (!/indeed\.com$/i.test(url.hostname)) return null;
+      const jk = url.searchParams.get('jk') ?? url.searchParams.get('vjk');
+      if (jk) return jk;
+      const ad = /\/(pagead|rc)\/clk/.test(url.pathname) ? url.searchParams.get('ad') : null;
+      return ad ? `ad-${createHash('sha1').update(ad).digest('hex').slice(0, 16)}` : null;
+    },
+    canonical: (id, url) => (id.startsWith('ad-') ? url.href : `https://ae.indeed.com/viewjob?jk=${id}`),
   },
   bayt: {
     from: /(^|\.)bayt\.com$/i,
@@ -68,17 +78,21 @@ function candidates(href: string): URL[] {
 }
 
 /** Text that is a button or boilerplate, never a job title. */
-const NOISE = /^(apply|apply now|easy apply|view( job)?|view details|see (all|more)( jobs)?|more jobs|save|unsubscribe|new|promoted|actively recruiting|be an early applicant|\d+ (applicants?|connections?).*|\d+\s*(min|minutes?|h|hours?|d|days?|weeks?) ago|just now|today)$/i;
+const NOISE = /^(apply|apply now|easy apply|view( job)?|view details|see (all|more)( jobs)?|more jobs|save|unsubscribe|new|promoted|actively recruiting|be an early applicant|[•·|]|\d+ (applicants?|connections?).*|\d+\+?\s*(min|minutes?|h|hours?|d|days?|weeks?|months?) ago|just now|today|yesterday|\d+\s*-\s*\d+ years|\d{1,2} (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*|(\$|aed|usd)?[\d.,]+k?\s*-\s*(\$|aed|usd)?[\d.,]+k?( \/ (month|year|hr))?)$/i;
 const clean = (text: string) => text.replace(/\s+/g, ' ').trim();
+
+/** The text lines of an element, without buttons and boilerplate. */
+const linesOf = (node: HTMLElement) =>
+  node.structuredText
+    .split('\n')
+    .map(clean)
+    .filter((line) => line && !NOISE.test(line));
 
 /** The text lines of the smallest block around the link that holds more than the title. */
 function contextLines(anchor: HTMLElement, title: string): string[] {
   let node: HTMLElement | null = anchor.parentNode;
   for (let depth = 0; node && depth < 6; depth++, node = node.parentNode) {
-    const lines = node.structuredText
-      .split('\n')
-      .map(clean)
-      .filter((line) => line && !NOISE.test(line));
+    const lines = linesOf(node);
     const at = lines.findIndex((line) => line.includes(title));
     if (at !== -1 && lines.length > at + 1) return lines.slice(at + 1, at + 4);
   }
@@ -122,12 +136,16 @@ export function parseAlert(site: Site, html: string, receivedAt?: Date): Job[] {
     const best = titled[0];
     if (!best) continue;
 
-    const { company, location } = companyAndLocation(contextLines(best.anchor, best.text));
+    // LinkedIn, Bayt, and Naukrigulf wrap the whole card in one link, one line each for the title,
+    // the company, and the place. Otherwise the title is the link and the rest is around it.
+    const own = linesOf(best.anchor);
+    const [title, context] = own.length >= 2 ? [own[0]!, own.slice(1)] : [best.text, contextLines(best.anchor, best.text)];
+    const { company, location } = companyAndLocation(context);
     jobs.push({
       id: `${site}:${id}`,
       source: site,
       company,
-      title: best.text,
+      title,
       location,
       url: rule.canonical(id, url),
       postedAt: receivedAt?.toISOString(),

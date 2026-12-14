@@ -1,6 +1,6 @@
-// The layouts here are made up, in the shapes these sites tend to use: a card per job, the same job
-// linked from its logo, title, and button, and links wrapped in click trackers. Real alert emails
-// saved with `npm run inbox -- --save` are the better test once they exist.
+// The layouts here are made up, in the shapes these sites use: a card per job, the same job linked
+// from its logo, title, and button, links wrapped in click trackers, and (as real alerts saved with
+// `npm run inbox -- --save` showed) whole cards wrapped in one link.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { parseAlert, siteFor } from '../src/email/parse.ts';
@@ -72,4 +72,39 @@ test('Bayt: job id from the end of the path, tracking dropped', () => {
 
 test('an email with no job links gives no jobs', () => {
   assert.deepEqual(parseAlert('linkedin', '<p>Confirm your email address</p><a href="https://www.linkedin.com/feed">Open</a>'), []);
+});
+
+test('a whole card in one link: title, company, and place from its lines, badges and dates dropped', () => {
+  const html = `
+    <a href="https://www.linkedin.com/comm/jobs/view/4498303425/?trk=eml">
+      <table><tr><td><img src="logo.png"></td><td>
+        <a>Lead Mobile Developer</a>
+        <p>Citylink Shuttle · Dubai, United Arab Emirates (On-site)</p>
+        <p>Easy Apply</p>
+      </td></tr></table>
+    </a>
+    <a href="https://www.naukrigulf.com/senior-ios-engineer-jobs-in-dubai-uae-jid-251126502235">
+      <div>Senior iOS Engineer</div><div>GSSTech Group</div><div>6 - 11 Years</div>
+      <div>Dubai - United Arab Emirates</div><div>24 Nov</div>
+    </a>`;
+  const [job] = parseAlert('linkedin', html);
+  assert.equal(job?.title, 'Lead Mobile Developer');
+  assert.equal(job?.company, 'Citylink Shuttle');
+  assert.equal(job?.location, 'Dubai, United Arab Emirates (On-site)');
+
+  const [ng] = parseAlert('naukrigulf', html);
+  assert.equal(ng?.title, 'Senior iOS Engineer');
+  assert.equal(ng?.company, 'GSSTech Group');
+  assert.equal(ng?.location, 'Dubai - United Arab Emirates');
+});
+
+test('Indeed: a sponsored job, linked only through an ad click, keeps that link', () => {
+  const link = 'https://ae.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0Bgpx';
+  const html = `<table><tr><td><a href="${link}">Flutter Developer</a></td></tr>
+    <tr><td>Acme FZCO</td></tr><tr><td>Dubai</td></tr></table>`;
+  const [job] = parseAlert('indeed', html);
+  assert.equal(job?.title, 'Flutter Developer');
+  assert.equal(job?.company, 'Acme FZCO');
+  assert.equal(job?.url, link);
+  assert.match(job?.id ?? '', /^indeed:ad-[0-9a-f]{16}$/);
 });
