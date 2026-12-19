@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "enterprise": "2026-12-19T18:55:48.909Z",
+    "enterprise": "2026-12-19T21:58:08.775Z",
     "jsearch": "2026-12-19T14:44:32.869Z",
-    "workableSearch": "2026-12-19T18:55:48.909Z",
-    "getro": "2026-12-19T18:55:48.909Z"
+    "workableSearch": "2026-12-19T21:58:08.775Z",
+    "getro": "2026-12-19T21:58:08.775Z"
   },
   "sources": [
     "ashby:elevenlabs",
@@ -161,6 +161,7 @@
     "fp:|business development executive anm|uae": "2026-12-11T08:00:23.390Z",
     "fp:|business development manager ii|uae": "2026-12-17T15:43:48.600Z",
     "fp:|business development manager quick commerce|uae": "2026-12-10T15:58:38.046Z",
+    "fp:|business development manager remote|uae": "2026-12-19T21:58:08.775Z",
     "fp:|business development manager|uae": "2026-12-08T12:59:30.896Z",
     "fp:|business development representative german speaking|uae": "2026-12-10T15:58:38.046Z",
     "fp:|business development representative|uae": "2026-12-03T13:19:33.127Z",
@@ -215,6 +216,7 @@
     "fp:|cpt 11905 medical scribe clinical documentation virtual assistant|uae": "2026-12-18T23:43:32.110Z",
     "fp:|cpt 11912 executive and administrative virtual assistant|uae": "2026-12-16T22:21:47.645Z",
     "fp:|creative design intern|uae": "2026-12-04T17:18:58.033Z",
+    "fp:|creative producer game design concept development|uae": "2026-12-19T21:58:08.775Z",
     "fp:|creative retoucher|uae": "2026-12-08T01:50:55.412Z",
     "fp:|creative strategist uresta|uae": "2026-12-10T15:58:38.046Z",
     "fp:|creative strategy manager|uae": "2026-12-05T07:29:52.599Z",
@@ -459,6 +461,7 @@
     "fp:|language lead kabuverdianu|uae": "2026-12-09T11:11:35.514Z",
     "fp:|language lead lingala|uae": "2026-12-09T11:11:35.514Z",
     "fp:|lao language project contributor|uae": "2026-12-19T08:42:22.418Z",
+    "fp:|lead liveops monetization designer|uae": "2026-12-19T21:58:08.775Z",
     "fp:|lead marketing web developer|uae": "2026-12-04T08:20:19.384Z",
     "fp:|lead water engineer|uae": "2026-12-16T03:11:55.716Z",
     "fp:|leadership and innovation lab premier mentor|uae": "2026-12-08T12:59:30.896Z",
@@ -907,6 +910,7 @@
     "fp:|un women management specialist organizational performance and business intelligence ipsa 11 homebased|uae": "2026-12-03T13:19:33.127Z",
     "fp:|un women senior strategic advisor sustainable finance international financial institutions home based ipsas 13|uae": "2026-12-11T08:00:23.390Z",
     "fp:|unclaimed property compliance manager|uae": "2026-12-11T08:00:23.390Z",
+    "fp:|underwriting analyst|uae": "2026-12-19T21:58:08.775Z",
     "fp:|urdu instructor online|uae": "2026-12-10T01:35:14.104Z",
     "fp:|ux designer trainee|uae": "2026-12-10T15:58:38.046Z",
     "fp:|value engineer applied ai|uae": "2026-12-11T08:00:23.390Z",
@@ -4472,6 +4476,10 @@
     "remotedxb:4266434": "2026-12-19T18:55:48.909Z",
     "remotedxb:4266435": "2026-12-19T18:55:48.909Z",
     "remotedxb:4266436": "2026-12-19T18:55:48.909Z",
+    "remotedxb:4267521": "2026-12-19T21:58:08.775Z",
+    "remotedxb:4267563": "2026-12-19T21:58:08.775Z",
+    "remotedxb:4267565": "2026-12-19T21:58:08.775Z",
+    "remotedxb:4267571": "2026-12-19T21:58:08.775Z",
     "remotedxb:885336": "2026-12-10T01:35:14.104Z",
     "remotedxb:921633": "2026-12-07T02:26:25.676Z",
     "remotedxb:921641": "2026-12-07T02:26:25.676Z",
