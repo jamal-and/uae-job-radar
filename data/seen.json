@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "enterprise": "2026-12-19T14:44:32.869Z",
+    "enterprise": "2026-12-19T18:55:48.909Z",
     "jsearch": "2026-12-19T14:44:32.869Z",
-    "workableSearch": "2026-12-19T14:44:32.869Z",
-    "getro": "2026-12-19T14:44:32.869Z"
+    "workableSearch": "2026-12-19T18:55:48.909Z",
+    "getro": "2026-12-19T18:55:48.909Z"
   },
   "sources": [
     "ashby:elevenlabs",
@@ -101,6 +101,7 @@
     "fp:|administrativo contable|uae": "2026-12-10T01:35:14.104Z",
     "fp:|admissions fellow|uae": "2026-12-14T09:58:58.885Z",
     "fp:|advisor|uae": "2026-12-04T08:20:19.384Z",
+    "fp:|advocacy intern nigeria miis|uae": "2026-12-19T18:55:48.909Z",
     "fp:|affiliate manager asia|uae": "2026-12-03T13:19:33.127Z",
     "fp:|agente de atención y gestión de reservas|uae": "2026-12-10T01:35:14.104Z",
     "fp:|agentic growth value transformation lead|uae": "2026-12-11T08:00:23.390Z",
@@ -553,6 +554,7 @@
     "fp:|partner sales manager gsi mena|uae": "2026-12-10T01:35:14.104Z",
     "fp:|partner solutions architect uae|uae": "2026-12-16T03:11:55.716Z",
     "fp:|partner|uae": "2026-12-05T07:29:52.599Z",
+    "fp:|partnership development intern miis|uae": "2026-12-19T18:55:48.909Z",
     "fp:|partnerships inbound specialist|uae": "2026-12-10T15:58:38.046Z",
     "fp:|partnerships manager creator content|uae": "2026-12-03T13:19:33.127Z",
     "fp:|payer partnerships director|uae": "2026-12-04T08:20:19.384Z",
@@ -883,6 +885,7 @@
     "fp:|telugu language labor payroll hr compliance specialist ai evaluator|uae": "2026-12-17T15:43:48.600Z",
     "fp:|telugu language legal subject matter expert ai evaluator|uae": "2026-12-19T08:42:22.418Z",
     "fp:|telugu localization translator|uae": "2026-12-09T00:00:18.078Z",
+    "fp:|terms of reference somali maxaa language lead|uae": "2026-12-19T18:55:48.909Z",
     "fp:|trainee|uae": "2026-12-09T11:11:35.514Z",
     "fp:|translator with arabic freelance|uae": "2026-12-10T01:35:14.104Z",
     "fp:|translator with danish|uae": "2026-12-10T01:35:14.104Z",
@@ -925,6 +928,7 @@
     "fp:|virtual non clinical manager|uae": "2026-12-03T13:19:33.127Z",
     "fp:|visual marketing designer|uae": "2026-12-03T13:19:33.127Z",
     "fp:|voc specialist|uae": "2026-12-05T07:29:52.599Z",
+    "fp:|volunteer translation project manager|uae": "2026-12-19T18:55:48.909Z",
     "fp:|volunteer|uae": "2026-12-03T13:19:33.127Z",
     "fp:|vp employer sales|uae": "2026-12-07T02:26:25.676Z",
     "fp:|vp of digital marketing|uae": "2026-12-03T13:19:33.127Z",
@@ -4464,6 +4468,10 @@
     "remotedxb:4264226": "2026-12-19T14:44:32.869Z",
     "remotedxb:4264737": "2026-12-19T14:44:32.869Z",
     "remotedxb:4265284": "2026-12-19T14:44:32.869Z",
+    "remotedxb:4266433": "2026-12-19T18:55:48.909Z",
+    "remotedxb:4266434": "2026-12-19T18:55:48.909Z",
+    "remotedxb:4266435": "2026-12-19T18:55:48.909Z",
+    "remotedxb:4266436": "2026-12-19T18:55:48.909Z",
     "remotedxb:885336": "2026-12-10T01:35:14.104Z",
     "remotedxb:921633": "2026-12-07T02:26:25.676Z",
     "remotedxb:921641": "2026-12-07T02:26:25.676Z",
