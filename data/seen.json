@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "enterprise": "2026-12-20T11:14:35.164Z",
+    "enterprise": "2026-12-20T16:14:09.099Z",
     "jsearch": "2026-12-20T05:44:21.905Z",
-    "workableSearch": "2026-12-20T11:14:35.164Z",
-    "getro": "2026-12-20T11:14:35.164Z"
+    "workableSearch": "2026-12-20T16:14:09.099Z",
+    "getro": "2026-12-20T16:14:09.099Z"
   },
   "sources": [
     "ashby:elevenlabs",
@@ -130,6 +130,7 @@
     "fp:|asistente en edicion de videos imágenes con ia remoto|uae": "2026-12-10T01:35:14.104Z",
     "fp:|assamese language project contributor|uae": "2026-12-19T08:42:22.418Z",
     "fp:|assistant manager financial control|uae": "2026-12-08T01:50:55.412Z",
+    "fp:|assistant vice president academic affairs|uae": "2026-12-20T16:14:09.099Z",
     "fp:|associate care manager|uae": "2026-12-18T02:44:02.718Z",
     "fp:|associate creative director design keynotes and events|uae": "2026-12-03T13:19:33.127Z",
     "fp:|associate customer service|uae": "2026-12-10T15:58:38.046Z",
@@ -433,6 +434,7 @@
     "fp:|insurance coordinator uaen|uae": "2026-12-15T07:33:06.519Z",
     "fp:|insurance specialist|uae": "2026-12-05T16:33:28.628Z",
     "fp:|integration engineer|uae": "2026-12-04T08:20:19.384Z",
+    "fp:|interim finance support|uae": "2026-12-20T16:14:09.099Z",
     "fp:|interior architect|uae": "2026-12-14T09:58:58.885Z",
     "fp:|intern|uae": "2026-12-03T13:19:33.127Z",
     "fp:|international creative writer with bengali|uae": "2026-12-10T01:35:14.104Z",
@@ -511,6 +513,7 @@
     "fp:|marketing senior analyst|uae": "2026-12-10T01:35:14.104Z",
     "fp:|marketing specialist|uae": "2026-12-14T09:58:58.885Z",
     "fp:|marketing werkstudent köln bonn remote|uae": "2026-12-10T15:58:38.046Z",
+    "fp:|mathematician|uae": "2026-12-20T16:14:09.099Z",
     "fp:|maximo practice director|uae": "2026-12-19T08:42:22.418Z",
     "fp:|maximo programme director mas upgrade lead|uae": "2026-12-19T08:42:22.418Z",
     "fp:|media buyer asia|uae": "2026-12-03T13:19:33.127Z",
@@ -4514,6 +4517,10 @@
     "remotedxb:4270023": "2026-12-20T11:14:35.164Z",
     "remotedxb:4270043": "2026-12-20T11:14:35.164Z",
     "remotedxb:4270199": "2026-12-20T11:14:35.164Z",
+    "remotedxb:4270652": "2026-12-20T16:14:09.099Z",
+    "remotedxb:4270724": "2026-12-20T16:14:09.099Z",
+    "remotedxb:4270765": "2026-12-20T16:14:09.099Z",
+    "remotedxb:4271183": "2026-12-20T16:14:09.099Z",
     "remotedxb:885336": "2026-12-10T01:35:14.104Z",
     "remotedxb:921633": "2026-12-07T02:26:25.676Z",
     "remotedxb:921641": "2026-12-07T02:26:25.676Z",
