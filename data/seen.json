@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "enterprise": "2026-12-20T23:42:08.098Z",
+    "enterprise": "2026-12-21T02:44:10.071Z",
     "jsearch": "2026-12-20T20:10:58.586Z",
-    "workableSearch": "2026-12-20T23:42:08.098Z",
-    "getro": "2026-12-20T23:42:08.098Z"
+    "workableSearch": "2026-12-21T02:44:10.071Z",
+    "getro": "2026-12-21T02:44:10.071Z"
   },
   "sources": [
     "ashby:elevenlabs",
@@ -168,6 +168,7 @@
     "fp:|business development manager|uae": "2026-12-08T12:59:30.896Z",
     "fp:|business development representative german speaking|uae": "2026-12-10T15:58:38.046Z",
     "fp:|business development representative|uae": "2026-12-03T13:19:33.127Z",
+    "fp:|business development sales advisor nature based solutions|uae": "2026-12-21T02:44:10.071Z",
     "fp:|business development senior director managing director|uae": "2026-12-16T03:11:55.716Z",
     "fp:|business growth partner|uae": "2026-12-10T15:58:38.046Z",
     "fp:|business intelligence engineer|uae": "2026-12-04T08:20:19.384Z",
@@ -4509,6 +4510,8 @@
     "remotedxb:4267571": "2026-12-19T21:58:08.775Z",
     "remotedxb:4268136": "2026-12-20T00:46:10.048Z",
     "remotedxb:4268140": "2026-12-20T00:46:10.048Z",
+    "remotedxb:4268449": "2026-12-21T02:44:10.071Z",
+    "remotedxb:4268450": "2026-12-21T02:44:10.071Z",
     "remotedxb:4268566": "2026-12-20T05:44:21.905Z",
     "remotedxb:4268722": "2026-12-20T05:44:21.905Z",
     "remotedxb:4269514": "2026-12-20T11:14:35.164Z",
@@ -4532,6 +4535,7 @@
     "remotedxb:4271290": "2026-12-20T20:10:58.586Z",
     "remotedxb:4271291": "2026-12-20T20:10:58.586Z",
     "remotedxb:4271397": "2026-12-20T20:10:58.586Z",
+    "remotedxb:4272511": "2026-12-21T02:44:10.071Z",
     "remotedxb:885336": "2026-12-10T01:35:14.104Z",
     "remotedxb:921633": "2026-12-07T02:26:25.676Z",
     "remotedxb:921641": "2026-12-07T02:26:25.676Z",
