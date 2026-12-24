@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "enterprise": "2026-12-24T01:19:10.719Z",
+    "enterprise": "2026-12-24T07:35:15.536Z",
     "jsearch": "2026-12-23T20:56:18.440Z",
-    "workableSearch": "2026-12-24T01:19:10.719Z",
-    "getro": "2026-12-24T01:19:10.719Z"
+    "workableSearch": "2026-12-24T07:35:15.536Z",
+    "getro": "2026-12-24T07:35:15.536Z"
   },
   "sources": [
     "ashby:elevenlabs",
@@ -171,6 +171,7 @@
     "fp:|automation specialist|uae": "2026-12-18T02:44:02.718Z",
     "fp:|avp product marketing|uae": "2026-12-22T08:40:31.128Z",
     "fp:|azure disaster recovery engineer|uae": "2026-12-22T21:34:20.481Z",
+    "fp:|b2b technical business analyst|uae": "2026-12-24T07:35:15.536Z",
     "fp:|ba pm power bi consultant|uae": "2026-12-10T15:58:38.046Z",
     "fp:|backend software engineer|uae": "2026-12-10T01:35:14.104Z",
     "fp:|backend software team lead|uae": "2026-12-16T03:11:55.716Z",
@@ -1085,6 +1086,7 @@
     "fp:|strategic recruiter corporate talent acquisition|uae": "2026-12-14T09:58:58.885Z",
     "fp:|strategic sales global|uae": "2026-12-13T22:07:02.036Z",
     "fp:|strategic sourcing manager|uae": "2026-12-04T23:59:28.397Z",
+    "fp:|strategy consultant mit fokus auf daten ki digitalisierung|uae": "2026-12-24T07:35:15.536Z",
     "fp:|strategy fellow|uae": "2026-12-14T09:58:58.885Z",
     "fp:|structured finance analyst|uae": "2026-12-10T15:58:38.046Z",
     "fp:|student project manager|uae": "2026-12-18T08:54:02.532Z",
@@ -1097,6 +1099,7 @@
     "fp:|support engineer|uae": "2026-12-14T10:24:30.772Z",
     "fp:|support specialist india team|uae": "2026-12-09T11:11:35.514Z",
     "fp:|surgical coding auditor|uae": "2026-12-04T08:20:19.384Z",
+    "fp:|svp brand strategy marketing|uae": "2026-12-24T07:35:15.536Z",
     "fp:|system administrator|uae": "2026-12-14T10:24:30.772Z",
     "fp:|t cpt 11906 wordpress and woocommerce technical support virtual assistant|uae": "2026-12-16T03:11:55.716Z",
     "fp:|talent acquisition associate|uae": "2026-12-04T23:59:28.397Z",
@@ -1993,6 +1996,7 @@
     "fp:gururo|cloud engineer|uae": "2026-11-19T12:43:17.397Z",
     "fp:halcyon|vp sales uk europe|uae": "2026-11-19T21:01:51.510Z",
     "fp:halian managed services recruitment and contract staffing agency|senior react native developer|abu dhabi": "2026-12-23T20:56:18.440Z",
+    "fp:halian|senior react native developer|abu dhabi": "2026-12-24T07:35:15.536Z",
     "fp:hanna andersson|director digital product ux|uae": "2026-11-19T12:43:17.397Z",
     "fp:herself health|senior manager medical economics|uae": "2026-11-25T22:06:06.699Z",
     "fp:hewlett packard enterprise|hybrid solutions channel specialist|uae": "2026-11-27T23:18:58.099Z",
@@ -3009,6 +3013,7 @@
     "linkedin:4503938643": "2026-12-19T08:42:22.418Z",
     "linkedin:4503951926": "2026-12-19T08:42:22.418Z",
     "linkedin:4504379409": "2026-12-20T11:14:35.164Z",
+    "linkedin:4504678756": "2026-12-24T07:35:15.536Z",
     "naukrigulf:041126501803": "2026-12-14T10:24:30.772Z",
     "naukrigulf:101126000089": "2026-12-14T10:24:30.772Z",
     "naukrigulf:121026500114": "2026-12-14T10:24:30.772Z",
@@ -5078,6 +5083,9 @@
     "remotedxb:4344763": "2026-12-24T01:19:10.719Z",
     "remotedxb:4344809": "2026-12-24T01:19:10.719Z",
     "remotedxb:4345096": "2026-12-24T01:19:10.719Z",
+    "remotedxb:4345955": "2026-12-24T07:35:15.536Z",
+    "remotedxb:4348511": "2026-12-24T07:35:15.536Z",
+    "remotedxb:4349799": "2026-12-24T07:35:15.536Z",
     "remotedxb:885336": "2026-12-10T01:35:14.104Z",
     "remotedxb:921633": "2026-12-07T02:26:25.676Z",
     "remotedxb:921641": "2026-12-07T02:26:25.676Z",
