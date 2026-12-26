@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "enterprise": "2026-12-26T18:28:48.688Z",
+    "enterprise": "2026-12-26T22:21:02.523Z",
     "jsearch": "2026-12-26T13:43:06.480Z",
-    "workableSearch": "2026-12-26T18:28:48.688Z",
-    "getro": "2026-12-26T18:28:48.688Z"
+    "workableSearch": "2026-12-26T22:21:02.523Z",
+    "getro": "2026-12-26T22:21:02.523Z"
   },
   "sources": [
     "ashby:elevenlabs",
@@ -497,7 +497,9 @@
     "fp:|graphic designer|uae": "2026-12-10T01:35:14.104Z",
     "fp:|growth engineer|uae": "2026-12-18T08:54:02.532Z",
     "fp:|growth lead social ads|uae": "2026-12-22T16:13:30.957Z",
+    "fp:|growth marketer psyaccess|uae": "2026-12-26T22:21:02.523Z",
     "fp:|growth marketing director dtc online training courses|uae": "2026-12-14T09:58:58.885Z",
+    "fp:|growth product marketer mental health portfolio|uae": "2026-12-26T22:21:02.523Z",
     "fp:|growth specialist google ads seo content|uae": "2026-12-09T00:00:18.078Z",
     "fp:|gtm engineer|uae": "2026-12-04T08:20:19.384Z",
     "fp:|gtm engineering lead|uae": "2026-12-09T00:00:18.078Z",
@@ -673,6 +675,7 @@
     "fp:|ml engineer|uae": "2026-12-05T07:29:52.599Z",
     "fp:|mobile app manager|uae": "2026-12-08T01:50:55.412Z",
     "fp:|mobile app web developer|uae": "2026-12-11T08:00:23.390Z",
+    "fp:|mobile transport network planning and optimization engineer|uae": "2026-12-26T22:21:02.523Z",
     "fp:|motion interactive brand designer|uae": "2026-12-03T13:19:33.127Z",
     "fp:|multi entity controller|uae": "2026-12-14T10:24:30.772Z",
     "fp:|multi solution architect|uae": "2026-12-23T01:44:38.784Z",
@@ -5168,6 +5171,9 @@
     "remotedxb:4364641": "2026-12-26T13:43:06.480Z",
     "remotedxb:4365660": "2026-12-26T18:28:48.688Z",
     "remotedxb:4365782": "2026-12-26T18:28:48.688Z",
+    "remotedxb:4366535": "2026-12-26T22:21:02.523Z",
+    "remotedxb:4366536": "2026-12-26T22:21:02.523Z",
+    "remotedxb:4366683": "2026-12-26T22:21:02.523Z",
     "remotedxb:885336": "2026-12-10T01:35:14.104Z",
     "remotedxb:921633": "2026-12-07T02:26:25.676Z",
     "remotedxb:921641": "2026-12-07T02:26:25.676Z",
