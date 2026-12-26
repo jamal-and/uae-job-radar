@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "enterprise": "2026-12-26T13:43:06.480Z",
+    "enterprise": "2026-12-26T18:28:48.688Z",
     "jsearch": "2026-12-26T13:43:06.480Z",
-    "workableSearch": "2026-12-26T13:43:06.480Z",
-    "getro": "2026-12-26T13:43:06.480Z"
+    "workableSearch": "2026-12-26T18:28:48.688Z",
+    "getro": "2026-12-26T18:28:48.688Z"
   },
   "sources": [
     "ashby:elevenlabs",
@@ -284,6 +284,7 @@
     "fp:|cpt 11912 executive and administrative virtual assistant|uae": "2026-12-16T22:21:47.645Z",
     "fp:|cpt 11932 lead generation and appointment setting virtual assistant|uae": "2026-12-24T01:19:10.719Z",
     "fp:|cpt 11939 financial operations specialist|uae": "2026-12-24T01:19:10.719Z",
+    "fp:|creative associate|uae": "2026-12-26T18:28:48.688Z",
     "fp:|creative design intern|uae": "2026-12-04T17:18:58.033Z",
     "fp:|creative producer game design concept development|uae": "2026-12-19T21:58:08.775Z",
     "fp:|creative retoucher|uae": "2026-12-08T01:50:55.412Z",
@@ -1123,6 +1124,7 @@
     "fp:|system administrator|uae": "2026-12-14T10:24:30.772Z",
     "fp:|t cpt 11906 wordpress and woocommerce technical support virtual assistant|uae": "2026-12-16T03:11:55.716Z",
     "fp:|talent acquisition associate|uae": "2026-12-04T23:59:28.397Z",
+    "fp:|talent acquisition lead|uae": "2026-12-26T18:28:48.688Z",
     "fp:|talent acquisition partner contractor|uae": "2026-12-04T08:20:19.384Z",
     "fp:|talent acquisition specialist|uae": "2026-12-26T00:29:47.275Z",
     "fp:|talent operations coordinator|uae": "2026-12-23T01:44:38.784Z",
@@ -5164,6 +5166,8 @@
     "remotedxb:4363232": "2026-12-26T00:29:47.275Z",
     "remotedxb:4363331": "2026-12-26T00:29:47.275Z",
     "remotedxb:4364641": "2026-12-26T13:43:06.480Z",
+    "remotedxb:4365660": "2026-12-26T18:28:48.688Z",
+    "remotedxb:4365782": "2026-12-26T18:28:48.688Z",
     "remotedxb:885336": "2026-12-10T01:35:14.104Z",
     "remotedxb:921633": "2026-12-07T02:26:25.676Z",
     "remotedxb:921641": "2026-12-07T02:26:25.676Z",
