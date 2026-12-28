@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "enterprise": "2026-12-27T23:37:06.186Z",
-    "jsearch": "2026-12-27T15:13:25.832Z",
-    "workableSearch": "2026-12-27T23:37:06.186Z",
-    "getro": "2026-12-27T23:37:06.186Z"
+    "enterprise": "2026-12-28T03:19:57.806Z",
+    "jsearch": "2026-12-28T03:19:57.806Z",
+    "workableSearch": "2026-12-28T03:19:57.806Z",
+    "getro": "2026-12-28T03:19:57.806Z"
   },
   "sources": [
     "ashby:elevenlabs",
@@ -875,6 +875,7 @@
     "fp:|sales development representative inbound|uae": "2026-12-16T03:11:55.716Z",
     "fp:|sales development representative uae|uae": "2026-12-04T08:20:19.384Z",
     "fp:|sales development representative|uae": "2026-12-08T12:59:30.896Z",
+    "fp:|sales director europe|uae": "2026-12-28T03:19:57.806Z",
     "fp:|sales director|uae": "2026-12-09T00:00:18.078Z",
     "fp:|sales enablement manager|uae": "2026-12-17T23:36:23.220Z",
     "fp:|sales engineer emea|uae": "2026-12-23T01:44:38.784Z",
@@ -1410,6 +1411,7 @@
     "fp:binance|binance accelerator program tradfi business development|united arab emirates": "2026-11-18T06:06:49.024Z",
     "fp:binance|binance accelerator program vip institutional sales|united arab emirates": "2026-11-18T06:06:49.024Z",
     "fp:binance|binance accelerator program vip sales|united arab emirates": "2026-11-19T21:01:51.510Z",
+    "fp:binance|binance charity director|united arab emirates": "2026-12-28T03:19:57.806Z",
     "fp:binance|business development equity capital markets|united arab emirates": "2026-11-18T06:06:49.024Z",
     "fp:binance|campaign operation specialist web3|united arab emirates": "2026-12-09T11:11:35.514Z",
     "fp:binance|card fraud chargeback risk strategist|united arab emirates": "2026-11-18T06:06:49.024Z",
@@ -2796,6 +2798,7 @@
     "greenhouse:binance:5080497101": "2026-12-17T15:43:48.600Z",
     "greenhouse:binance:5081491101": "2026-12-25T14:54:45.764Z",
     "greenhouse:binance:5086691101": "2026-12-22T16:13:30.957Z",
+    "greenhouse:binance:5088778101": "2026-12-28T03:19:57.806Z",
     "greenhouse:bybit:4856962101": "2026-11-18T06:06:49.024Z",
     "greenhouse:bybit:4860230101": "2026-11-18T06:06:49.024Z",
     "greenhouse:bybit:4863351101": "2026-11-18T06:06:49.024Z",
@@ -5187,6 +5190,7 @@
     "remotedxb:4367704": "2026-12-27T07:53:59.933Z",
     "remotedxb:4369663": "2026-12-27T15:13:25.832Z",
     "remotedxb:4371500": "2026-12-27T23:37:06.186Z",
+    "remotedxb:4372610": "2026-12-28T03:19:57.806Z",
     "remotedxb:885336": "2026-12-10T01:35:14.104Z",
     "remotedxb:921633": "2026-12-07T02:26:25.676Z",
     "remotedxb:921641": "2026-12-07T02:26:25.676Z",
