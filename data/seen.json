@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "enterprise": "2026-12-30T16:38:19.729Z",
+    "enterprise": "2026-12-30T22:30:17.960Z",
     "jsearch": "2026-12-30T16:38:19.729Z",
-    "workableSearch": "2026-12-30T16:38:19.729Z",
-    "getro": "2026-12-30T16:38:19.729Z"
+    "workableSearch": "2026-12-30T22:30:17.960Z",
+    "getro": "2026-12-30T22:30:17.960Z"
   },
   "sources": [
     "ashby:elevenlabs",
@@ -1052,6 +1052,7 @@
     "fp:|senior presales consultant|uae": "2026-12-24T15:06:47.413Z",
     "fp:|senior privacy analyst|uae": "2026-12-09T11:11:35.514Z",
     "fp:|senior product designer|uae": "2026-12-03T13:19:33.127Z",
+    "fp:|senior product led cro consultant freelance|uae": "2026-12-30T22:30:17.960Z",
     "fp:|senior product manager growth|uae": "2026-12-05T07:29:52.599Z",
     "fp:|senior product manager social trading|uae": "2026-12-10T01:35:14.104Z",
     "fp:|senior product manager|uae": "2026-12-03T13:19:33.127Z",
@@ -1641,6 +1642,7 @@
     "fp:bybit|recruitment operations specialist|abu dhabi": "2026-12-22T16:13:30.957Z",
     "fp:bybit|regional product manager|abu dhabi": "2026-12-10T15:58:38.046Z",
     "fp:bybit|regional sales lead|abu dhabi": "2026-11-18T06:06:49.024Z",
+    "fp:bybit|regulatory compliance director|abu dhabi": "2026-12-30T22:30:17.960Z",
     "fp:bybit|relationship manager|abu dhabi": "2026-11-18T06:06:49.024Z",
     "fp:bybit|risk control principal product specialist|abu dhabi": "2026-11-18T06:06:49.024Z",
     "fp:bybit|risk control product lead|abu dhabi": "2026-12-10T01:35:14.104Z",
@@ -2983,6 +2985,7 @@
     "greenhouse:bybit:5086849101": "2026-12-22T16:13:30.957Z",
     "greenhouse:bybit:5087991101": "2026-12-23T15:40:28.649Z",
     "greenhouse:bybit:5088458101": "2026-12-29T12:57:54.142Z",
+    "greenhouse:bybit:5090361101": "2026-12-30T22:30:17.960Z",
     "greenhouse:bybit:5090362101": "2026-12-30T16:38:19.729Z",
     "greenhouse:careem:8618945002": "2026-11-18T06:06:49.024Z",
     "greenhouse:careem:8640594002": "2026-11-18T06:06:49.024Z",
@@ -5348,6 +5351,10 @@
     "remotedxb:4432430": "2026-12-30T16:38:19.729Z",
     "remotedxb:4432476": "2026-12-30T16:38:19.729Z",
     "remotedxb:4433398": "2026-12-30T16:38:19.729Z",
+    "remotedxb:4437023": "2026-12-30T22:30:17.960Z",
+    "remotedxb:4437592": "2026-12-30T22:30:17.960Z",
+    "remotedxb:4437650": "2026-12-30T22:30:17.960Z",
+    "remotedxb:4438947": "2026-12-30T22:30:17.960Z",
     "remotedxb:885336": "2026-12-10T01:35:14.104Z",
     "remotedxb:921633": "2026-12-07T02:26:25.676Z",
     "remotedxb:921641": "2026-12-07T02:26:25.676Z",
