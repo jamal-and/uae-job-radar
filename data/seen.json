@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "enterprise": "2026-12-31T18:16:27.724Z",
-    "jsearch": "2026-12-31T10:42:56.761Z",
-    "workableSearch": "2026-12-31T18:16:27.724Z",
-    "getro": "2026-12-31T18:16:27.724Z"
+    "enterprise": "2026-12-31T23:45:01.172Z",
+    "jsearch": "2026-12-31T23:45:01.172Z",
+    "workableSearch": "2026-12-31T23:45:01.172Z",
+    "getro": "2026-12-31T23:45:01.172Z"
   },
   "sources": [
     "ashby:elevenlabs",
@@ -142,6 +142,7 @@
     "fp:|ai solutions manager customer experience|uae": "2026-12-15T07:33:06.519Z",
     "fp:|ai solutions training lead|uae": "2026-12-16T03:11:55.716Z",
     "fp:|ai video evaluator|uae": "2026-12-09T11:11:35.514Z",
+    "fp:|all stack engineer|uae": "2026-12-31T23:45:01.172Z",
     "fp:|amazon account specialist|uae": "2026-12-04T08:20:19.384Z",
     "fp:|analista de marketing pleno|uae": "2026-12-17T23:36:23.220Z",
     "fp:|analyst import export|uae": "2026-12-09T00:00:18.078Z",
@@ -5418,6 +5419,7 @@
     "remotedxb:4462846": "2026-12-31T18:16:27.724Z",
     "remotedxb:4463536": "2026-12-31T18:16:27.724Z",
     "remotedxb:4463878": "2026-12-31T18:16:27.724Z",
+    "remotedxb:4465867": "2026-12-31T23:45:01.172Z",
     "remotedxb:885336": "2026-12-10T01:35:14.104Z",
     "remotedxb:921633": "2026-12-07T02:26:25.676Z",
     "remotedxb:921641": "2026-12-07T02:26:25.676Z",
